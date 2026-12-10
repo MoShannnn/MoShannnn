@@ -1,5 +1,5 @@
 
-A passionate developer committed to gaining knowledge, skills, and experience. <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+A self-motivated developer committed to gaining knowledge, skills, and experience. <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 
 #### Frontend
 
